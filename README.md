@@ -1,1 +1,1 @@
-# quanttide-journal-of-devops
+# quanttide-journal-of-devops-engineering
